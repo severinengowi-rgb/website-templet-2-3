@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>NOVA Corporation | Technology & Engineering</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="NOVA Corporation — Australian technology, engineering and intelligent operations.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Theme Persistence -->
+    <script>
+        /* Keep Light/Dark mode stable while moving between pages. */
+        (function () {
+            try {
+                const theme = sessionStorage.getItem("nova-theme");
+
+                document.documentElement.dataset.theme =
+                    theme === "dark" ? "dark" : "light";
+
+            } catch (error) {
+                document.documentElement.dataset.theme = "light";
+            }
+        })();
+    </script>
+</head>
+
+<body>
+
+    <!-- =========================================
+         HEADER / NAVIGATION
+    ========================================== -->
+    <header class="site-header">
+
+        <div class="container navbar">
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+                <!-- Replace this with your company logo -->
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                >
+            </a>
+
+            <!-- Navigation -->
+            <nav>
+                <ul class="nav-links">
+
+                    <li>
+                        <a class="nav-link active" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="services.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="products.html">
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="projects.html">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="careers.html">
+                            Careers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="news.html">
+                            News
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <!-- Navigation Actions -->
+            <div class="nav-actions">
+
+                <!-- Dark / Light Mode -->
+                <button
+                    class="icon-btn"
+                    data-theme-toggle
+                    aria-label="Switch theme">
+                </button>
+
+                <!-- Mobile Menu -->
+                <button
+                    class="icon-btn menu-toggle"
+                    data-menu-toggle
+                    aria-label="Open mobile menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+    <main>
+
+        <!-- =========================================
+             HERO SECTION
+        ========================================== -->
+        <section class="hero">
+
+            <div class="hero-bg"></div>
+
+            <div class="hero-orb orb-1"></div>
+            <div class="hero-orb orb-2"></div>
+
+            <div class="container">
+
+                <div class="hero-content">
+
+                    <span
+                        class="eyebrow"
+                        style="color:#7dd3fc">
+                        Australian technology partner
+                    </span>
+
+                    <h1>
+                        Build what comes next.
+                    </h1>
+
+                    <p>
+                        We combine engineering, intelligent systems and
+                        digital transformation to help ambitious organisations
+                        operate with confidence.
+                    </p>
+
+                    <div class="hero-actions">
+
+                        <a
+                            class="btn btn-primary"
+                            href="services.html">
+                            Explore capabilities
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                        <a
+                            class="btn btn-secondary"
+                            href="projects.html">
+                            View projects
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                Scroll
+                <span></span>
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             STATS SECTION
+        ========================================== -->
+        <section class="stats">
+
+            <div class="container stat-grid">
+
+                <!-- Stat 1 -->
+                <div class="stat reveal">
+                    <strong
+                        data-counter
+                        data-target="6">
+                        0+
+                    </strong>
+
+                    <span>
+                        Years experience
+                    </span>
+                </div>
+
+                <!-- Stat 2 -->
+                <div class="stat reveal delay-1">
+                    <strong
+                        data-counter
+                        data-target="250">
+                        0+
+                    </strong>
+
+                    <span>
+                        Projects completed
+                    </span>
+                </div>
+
+                <!-- Stat 3 -->
+                <div class="stat reveal delay-2">
+                    <strong
+                        data-counter
+                        data-target="50">
+                        0+
+                    </strong>
+
+                    <span>
+                        Professionals
+                    </span>
+                </div>
+
+                <!-- Stat 4 -->
+                <div class="stat reveal delay-3">
+                    <strong
+                        data-counter
+                        data-target="30">
+                        0+
+                    </strong>
+
+                    <span>
+                        Business partners
+                    </span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             TRUSTED BRANDS
+        ========================================== -->
+        <section class="section brands">
+
+            <div class="container section-head reveal">
+
+                <span class="eyebrow">
+                    Trusted by leading brands
+                </span>
+
+                <h2>
+                    Built on dependable partnerships.
+                </h2>
+
+            </div>
+
+            <div class="logo-track">
+
+                <!-- Logo Row 1 -->
+                <div class="logo-row">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-01.svg"
+                        alt="Partner 1">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-02.svg"
+                        alt="Partner 2">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-03.svg"
+                        alt="Partner 3">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-04.svg"
+                        alt="Partner 4">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-05.svg"
+                        alt="Partner 5">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-06.svg"
+                        alt="Partner 6">
+
+                </div>
+
+                <!-- Logo Row 2 -->
+                <div class="logo-row">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-01.svg"
+                        alt="Partner 1">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-02.svg"
+                        alt="Partner 2">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-03.svg"
+                        alt="Partner 3">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-04.svg"
+                        alt="Partner 4">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-05.svg"
+                        alt="Partner 5">
+
+                    <img
+                        class="brand"
+                        src="images/brands/brand-06.svg"
+                        alt="Partner 6">
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             SERVICES SECTION
+        ========================================== -->
+        <section class="section">
+
+            <div class="container section-head reveal">
+
+                <span class="eyebrow">
+                    What we do
+                </span>
+
+                <h2>
+                    Technology that creates momentum.
+                </h2>
+
+                <p>
+                    From strategy to implementation, NOVA brings specialist
+                    teams together around practical outcomes.
+                </p>
+
+            </div>
+
+
+            <div class="container grid grid-3">
+
+                <!-- Service 1 -->
+                <article class="card reveal delay-2">
+
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/services/service-01.svg"
+                            alt="Digital Transformation">
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <h3>
+                            Digital Transformation
+                        </h3>
+
+                        <p>
+                            Modernise systems, workflows and customer
+                            experiences with an outcome-led approach.
+                        </p>
+
+                        <div class="meta">
+                            <span>Strategy</span>
+                            <span>Delivery</span>
+                        </div>
+
+                        <a
+                            class="arrow"
+                            href="services.html">
+                            Learn more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Service 2 -->
+                <article class="card reveal delay-3">
+
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/services/service-02.svg"
+                            alt="Engineering & Automation">
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <h3>
+                            Engineering & Automation
+                        </h3>
+
+                        <p>
+                            Design robust technical solutions that improve
+                            reliability, efficiency and scale.
+                        </p>
+
+                        <div class="meta">
+                            <span>Strategy</span>
+                            <span>Delivery</span>
+                        </div>
+
+                        <a
+                            class="arrow"
+                            href="services.html">
+                            Learn more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Service 3 -->
+                <article class="card reveal delay-1">
+
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/services/service-03.svg"
+                            alt="Data & Intelligence">
+
+                    </div>
+
+                    <div class="card-body">
+
+                        <h3>
+                            Data & Intelligence
+                        </h3>
+
+                        <p>
+                            Turn operational data into clear decisions through
+                            connected, intelligent platforms.
+                        </p>
+
+                        <div class="meta">
+                            <span>Strategy</span>
+                            <span>Delivery</span>
+                        </div>
+
+                        <a
+                            class="arrow"
+                            href="services.html">
+                            Learn more
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             WHY NOVA SECTION
+        ========================================== -->
+        <section class="section">
+
+            <div class="container split">
+
+                <!-- Project Image -->
+                <div class="split-image reveal">
+
+                    <img
+                        loading="lazy"
+                        src="images/projects/project-01.svg"
+                        alt="NOVA project in Sydney">
+
+                </div>
+
+
+                <!-- Content -->
+                <div class="reveal">
+
+                    <span class="eyebrow">
+                        Why NOVA
+                    </span>
+
+                    <h2>
+                        Big-picture thinking. Practical delivery.
+                    </h2>
+
+                    <p style="margin:20px 0">
+                        Established in 2020, NOVA Corporation works across
+                        Australia with teams that value clarity, engineering
+                        discipline and measurable outcomes.
+                    </p>
+
+
+                    <div class="grid grid-2">
+
+                        <div>
+                            <h3>01</h3>
+                            <p>Outcome focused</p>
+                        </div>
+
+                        <div>
+                            <h3>02</h3>
+                            <p>Independent expertise</p>
+                        </div>
+
+                        <div>
+                            <h3>03</h3>
+                            <p>Built to scale</p>
+                        </div>
+
+                        <div>
+                            <h3>04</h3>
+                            <p>Australian delivery</p>
+                        </div>
+
+                    </div>
+
+
+                    <a
+                        class="btn btn-primary"
+                        style="margin-top:28px"
+                        href="about.html">
+                        Meet NOVA
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CTA SECTION
+        ========================================== -->
+        <section class="section">
+
+            <div class="container cta reveal">
+
+                <span
+                    class="eyebrow"
+                    style="color:#7dd3fc">
+                    Start a conversation
+                </span>
+
+                <h2>
+                    Ready for the next chapter?
+                </h2>
+
+                <p>
+                    Tell us what you are building, improving or solving.
+                    We will bring the right people to the table.
+                </p>
+
+                <a
+                    class="btn btn-primary"
+                    href="contact.html">
+                    Contact NOVA
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+            <!-- Company Information -->
+            <div>
+
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                    style="height:42px;width:auto">
+
+                <p style="margin-top:18px">
+                    NOVA Corporation is an Australian technology and
+                    engineering partner helping organisations build
+                    resilient, intelligent operations.
+                </p>
+
+
+                <!-- Social Media -->
+                <div
+                    class="socials"
+                    style="margin-top:20px">
+
+                    <a
+                        class="social"
+                        href="https://wa.me/61412345678"
+                        aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.instagram.com/nova.corporation.example/"
+                        aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.facebook.com/"
+                        aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.linkedin.com/"
+                        aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.youtube.com/"
+                        aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Company Links -->
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <p>
+                    <a href="about.html">
+                        About
+                    </a>
+                </p>
+
+                <p>
+                    <a href="projects.html">
+                        Projects
+                    </a>
+                </p>
+
+                <p>
+                    <a href="careers.html">
+                        Careers
+                    </a>
+                </p>
+
+                <p>
+                    <a href="news.html">
+                        News
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- Solutions Links -->
+            <div>
+
+                <h3>
+                    Solutions
+                </h3>
+
+                <p>
+                    <a href="services.html">
+                        Services
+                    </a>
+                </p>
+
+                <p>
+                    <a href="products.html">
+                        Products
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html#faq">
+                        FAQ
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- Newsletter -->
+            <div>
+
+                <h3>
+                    Newsletter
+                </h3>
+
+                <p>
+                    Receive occasional insights from NOVA Corporation.
+                </p>
+
+                <form
+                    class="newsletter"
+                    data-demo
+                    data-message="Thanks — you are subscribed.">
+
+                    <input
+                        type="email"
+                        required
+                        placeholder="Email address"
+                        aria-label="Email address">
+
+                    <button
+                        aria-label="Subscribe">
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- Footer Bottom -->
+        <div class="container footer-bottom">
+
+            <span>
+                © 2020 NOVA Corporation. All rights reserved.
+            </span>
+
+            <span>
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                ·
+
+                <a href="#">
+                    Terms & Conditions
+                </a>
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         FLOATING WHATSAPP BUTTON
+    ========================================== -->
+    <a
+        class="whatsapp"
+        href="https://wa.me/61412345678"
+        aria-label="Chat with NOVA Corporation on WhatsApp">
+
+        <i class="fa-brands fa-whatsapp fa-xl"></i>
+
+    </a>
+
+
+    <!-- Toast Notification -->
+    <div
+        class="toast"
+        role="status">
+    </div>
+
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

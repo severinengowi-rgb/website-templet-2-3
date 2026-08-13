@@ -1,0 +1,792 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <!-- =========================
+         PAGE TITLE & META
+    ========================== -->
+    <title>Careers | NOVA Corporation</title>
+
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width,initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="NOVA Corporation — Australian technology, engineering and intelligent operations."
+    >
+
+
+    <!-- =========================
+         GOOGLE FONTS
+    ========================== -->
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+
+    <!-- =========================
+         FONT AWESOME
+    ========================== -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- =========================
+         MAIN CSS
+    ========================== -->
+    <link
+        rel="stylesheet"
+        href="css/style.css"
+    >
+
+
+    <!-- =========================
+         THEME INITIALIZATION
+         Keep Light/Dark mode stable
+         while moving between pages.
+    ========================== -->
+    <script>
+        /* Keep Light/Dark mode stable while moving between pages. */
+        (function(){
+            try{
+                const theme = sessionStorage.getItem("nova-theme");
+
+                document.documentElement.dataset.theme =
+                    theme === "dark" ? "dark" : "light";
+
+            }catch(error){
+                document.documentElement.dataset.theme = "light";
+            }
+        })();
+    </script>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER / NAVIGATION
+    ====================================================== -->
+    <header class="site-header">
+
+        <div class="container navbar">
+
+
+            <!-- =========================
+                 COMPANY LOGO
+            ========================== -->
+            <a
+                href="index.html"
+                class="logo"
+            >
+
+                <!-- Replace this with your company logo -->
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                >
+
+            </a>
+
+
+            <!-- =========================
+                 MAIN NAVIGATION
+            ========================== -->
+            <nav>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a
+                            class="nav-link"
+                            href="index.html"
+                        >
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            class="nav-link"
+                            href="about.html"
+                        >
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            class="nav-link"
+                            href="services.html"
+                        >
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            class="nav-link"
+                            href="products.html"
+                        >
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            class="nav-link"
+                            href="projects.html"
+                        >
+                            Projects
+                        </a>
+                    </li>
+
+                    <!-- Active Page -->
+                    <li>
+                        <a
+                            class="nav-link active"
+                            href="careers.html"
+                        >
+                            Careers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            class="nav-link"
+                            href="news.html"
+                        >
+                            News
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            class="nav-link"
+                            href="contact.html"
+                        >
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- =========================
+                 NAVIGATION ACTIONS
+            ========================== -->
+            <div class="nav-actions">
+
+                <!-- Light / Dark Mode Button -->
+                <button
+                    class="icon-btn"
+                    data-theme-toggle
+                    aria-label="Switch theme"
+                ></button>
+
+
+                <!-- Mobile Menu Button -->
+                <button
+                    class="icon-btn menu-toggle"
+                    data-menu-toggle
+                    aria-label="Open mobile menu"
+                >
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+    <main>
+
+
+        <!-- =================================================
+             PAGE HERO
+        ================================================== -->
+        <section class="page-hero">
+
+            <div class="container reveal">
+
+                <span class="eyebrow">
+                    Careers
+                </span>
+
+                <h1>
+                    Build your career where ideas become real.
+                </h1>
+
+                <p>
+                    Join a multidisciplinary Australian team solving
+                    meaningful technical and operational challenges.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             LIFE AT NOVA
+        ================================================== -->
+        <section class="section">
+
+            <div class="container split">
+
+
+                <!-- =========================
+                     LIFE AT NOVA TEXT
+                ========================== -->
+                <div class="reveal">
+
+                    <span class="eyebrow">
+                        Life at NOVA
+                    </span>
+
+                    <h2>
+                        Curious people. High standards. Room to grow.
+                    </h2>
+
+                    <p style="margin-top:18px">
+                        We value thoughtful collaboration, technical craft
+                        and the confidence to ask better questions.
+                    </p>
+
+                </div>
+
+
+                <!-- =========================
+                     TEAM IMAGE
+                ========================== -->
+                <div class="split-image reveal">
+
+                    <img
+                        loading="lazy"
+                        src="images/team/team-02.svg"
+                        alt="NOVA team"
+                    >
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             EMPLOYEE BENEFITS / CULTURE
+        ================================================== -->
+        <section class="section">
+
+            <div class="container grid grid-3">
+
+
+                <!-- =========================
+                     FLEXIBLE WORKING
+                ========================== -->
+                <article class="card reveal">
+
+                    <div class="card-body">
+
+                        <h3>
+                            Flexible ways of working
+                        </h3>
+
+                        <p>
+                            Balance focused collaboration with the flexibility
+                            needed for deep work.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =========================
+                     LEARNING & MENTORING
+                ========================== -->
+                <article class="card reveal delay-1">
+
+                    <div class="card-body">
+
+                        <h3>
+                            Learning & mentoring
+                        </h3>
+
+                        <p>
+                            Grow through peer learning, technical coaching
+                            and real responsibility.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =========================
+                     MEANINGFUL PROJECTS
+                ========================== -->
+                <article class="card reveal delay-2">
+
+                    <div class="card-body">
+
+                        <h3>
+                            Meaningful projects
+                        </h3>
+
+                        <p>
+                            Work on systems and services that matter
+                            to Australian organisations.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             JOB OPPORTUNITIES
+        ================================================== -->
+        <section class="section">
+
+
+            <!-- =========================
+                 SECTION HEADER
+            ========================== -->
+            <div class="container section-head reveal">
+
+                <span class="eyebrow">
+                    Opportunities
+                </span>
+
+                <h2>
+                    Roles at NOVA.
+                </h2>
+
+            </div>
+
+
+            <!-- =========================
+                 JOB LIST
+            ========================== -->
+            <div class="container grid grid-2">
+
+
+                <!-- =========================
+                     JOB 01
+                ========================== -->
+                <article class="card reveal">
+
+                    <div class="card-body">
+
+                        <h3>
+                            Automation Engineer
+                        </h3>
+
+
+                        <!-- Job Meta -->
+                        <div class="meta">
+
+                            <span>
+                                Sydney
+                            </span>
+
+                            <span>
+                                Full time
+                            </span>
+
+                        </div>
+
+
+                        <p>
+                            Design and implement reliable automation solutions.
+                        </p>
+
+
+                        <!-- Apply Button -->
+                        <a
+                            class="btn btn-primary"
+                            href="contact.html"
+                        >
+                            Apply
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =========================
+                     JOB 02
+                ========================== -->
+                <article class="card reveal">
+
+                    <div class="card-body">
+
+                        <h3>
+                            Digital Solutions Consultant
+                        </h3>
+
+
+                        <!-- Job Meta -->
+                        <div class="meta">
+
+                            <span>
+                                Melbourne
+                            </span>
+
+                            <span>
+                                Full time
+                            </span>
+
+                        </div>
+
+
+                        <p>
+                            Help clients shape practical digital transformation
+                            roadmaps.
+                        </p>
+
+
+                        <!-- Apply Button -->
+                        <a
+                            class="btn btn-primary"
+                            href="contact.html"
+                        >
+                            Apply
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             GRADUATE / INTERNSHIP CTA
+        ================================================== -->
+        <section class="section">
+
+            <div class="container cta reveal">
+
+                <h2>
+                    Graduate or internship pathway?
+                </h2>
+
+                <p>
+                    We welcome early-career applications from curious
+                    people ready to learn.
+                </p>
+
+                <a
+                    class="btn btn-primary"
+                    href="contact.html"
+                >
+                    Introduce yourself
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+
+            <!-- =========================
+                 COMPANY INFORMATION
+            ========================== -->
+            <div>
+
+                <!-- Footer Logo -->
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                    style="height:42px;width:auto"
+                >
+
+                <!-- Company Description -->
+                <p style="margin-top:18px">
+                    NOVA Corporation is an Australian technology and
+                    engineering partner helping organisations build
+                    resilient, intelligent operations.
+                </p>
+
+
+                <!-- =========================
+                     FOOTER SOCIAL LINKS
+                ========================== -->
+                <div
+                    class="socials"
+                    style="margin-top:20px"
+                >
+
+                    <!-- WhatsApp -->
+                    <a
+                        class="social"
+                        href="https://wa.me/61412345678"
+                        aria-label="WhatsApp"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+
+                    <!-- Instagram -->
+                    <a
+                        class="social"
+                        href="https://www.instagram.com/nova.corporation.example/"
+                        aria-label="Instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+
+                    <!-- Facebook -->
+                    <a
+                        class="social"
+                        href="https://www.facebook.com/"
+                        aria-label="Facebook"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+
+                    <!-- LinkedIn -->
+                    <a
+                        class="social"
+                        href="https://www.linkedin.com/"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+
+                    <!-- YouTube -->
+                    <a
+                        class="social"
+                        href="https://www.youtube.com/"
+                        aria-label="YouTube"
+                    >
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 COMPANY LINKS
+            ========================== -->
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <p>
+                    <a href="about.html">
+                        About
+                    </a>
+                </p>
+
+                <p>
+                    <a href="projects.html">
+                        Projects
+                    </a>
+                </p>
+
+                <p>
+                    <a href="careers.html">
+                        Careers
+                    </a>
+                </p>
+
+                <p>
+                    <a href="news.html">
+                        News
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 SOLUTIONS LINKS
+            ========================== -->
+            <div>
+
+                <h3>
+                    Solutions
+                </h3>
+
+                <p>
+                    <a href="services.html">
+                        Services
+                    </a>
+                </p>
+
+                <p>
+                    <a href="products.html">
+                        Products
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html#faq">
+                        FAQ
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 NEWSLETTER
+            ========================== -->
+            <div>
+
+                <h3>
+                    Newsletter
+                </h3>
+
+                <p>
+                    Receive occasional insights from NOVA Corporation.
+                </p>
+
+
+                <!-- Newsletter Form -->
+                <form
+                    class="newsletter"
+                    data-demo
+                    data-message="Thanks — you are subscribed."
+                >
+
+                    <input
+                        type="email"
+                        required
+                        placeholder="Email address"
+                        aria-label="Email address"
+                    >
+
+                    <button
+                        aria-label="Subscribe"
+                    >
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             FOOTER BOTTOM
+        ================================================== -->
+        <div class="container footer-bottom">
+
+            <!-- Copyright -->
+            <span>
+                © 2020 NOVA Corporation. All rights reserved.
+            </span>
+
+
+            <!-- Legal Links -->
+            <span>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                ·
+
+                <a href="#">
+                    Terms & Conditions
+                </a>
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         FLOATING WHATSAPP BUTTON
+    ====================================================== -->
+    <a
+        class="whatsapp"
+        href="https://wa.me/61412345678"
+        aria-label="Chat with NOVA Corporation on WhatsApp"
+    >
+        <i class="fa-brands fa-whatsapp fa-xl"></i>
+    </a>
+
+
+    <!-- =====================================================
+         TOAST NOTIFICATION
+    ====================================================== -->
+    <div
+        class="toast"
+        role="status"
+    ></div>
+
+
+    <!-- =====================================================
+         MAIN JAVASCRIPT
+    ====================================================== -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

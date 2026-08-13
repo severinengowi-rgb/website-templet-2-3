@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <title>Contact | NOVA Corporation</title>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="NOVA Corporation — Australian technology, engineering and intelligent operations."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- =========================================
+         THEME PERSISTENCE
+    ========================================== -->
+    <script>
+
+        /* Keep Light/Dark mode stable while moving between pages. */
+        (function () {
+
+            try {
+
+                const theme = sessionStorage.getItem("nova-theme");
+
+                document.documentElement.dataset.theme =
+                    theme === "dark" ? "dark" : "light";
+
+            } catch (error) {
+
+                document.documentElement.dataset.theme = "light";
+
+            }
+
+        })();
+
+    </script>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER / NAVIGATION
+    ========================================== -->
+
+    <header class="site-header">
+
+        <div class="container navbar">
+
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+
+                <!-- Replace this with your company logo -->
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                >
+
+            </a>
+
+
+            <!-- Navigation -->
+            <nav>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="services.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="products.html">
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="projects.html">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="careers.html">
+                            Careers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="news.html">
+                            News
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link active" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- Navigation Actions -->
+            <div class="nav-actions">
+
+                <!-- Theme Toggle -->
+                <button
+                    class="icon-btn"
+                    data-theme-toggle
+                    aria-label="Switch theme"
+                ></button>
+
+
+                <!-- Mobile Menu -->
+                <button
+                    class="icon-btn menu-toggle"
+                    data-menu-toggle
+                    aria-label="Open mobile menu"
+                >
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main>
+
+
+        <!-- =========================================
+             PAGE HERO
+        ========================================== -->
+
+        <section class="page-hero">
+
+            <div class="container reveal">
+
+                <span class="eyebrow">
+                    Contact NOVA
+                </span>
+
+                <h1>
+                    Let's build the next thing together.
+                </h1>
+
+                <p>
+                    Connect with our Australian team.
+                    This template uses fictional contact details
+                    that are easy to replace.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CONTACT INFORMATION + FORM
+        ========================================== -->
+
+        <section class="section">
+
+            <div class="container grid grid-2">
+
+
+                <!-- =====================================
+                     OFFICE INFORMATION
+                ====================================== -->
+
+                <div class="reveal">
+
+                    <span class="eyebrow">
+                        Australian offices
+                    </span>
+
+                    <h2>
+                        Find the right conversation.
+                    </h2>
+
+
+                    <div style="margin-top:28px">
+
+
+                        <!-- Sydney -->
+                        <h3>
+                            Sydney
+                        </h3>
+
+                        <p>
+                            100 Harbour Avenue,
+                            Sydney NSW 2000,
+                            Australia
+                        </p>
+
+
+                        <!-- Melbourne -->
+                        <h3 style="margin-top:22px">
+                            Melbourne
+                        </h3>
+
+                        <p>
+                            80 Collins Street,
+                            Melbourne VIC 3000,
+                            Australia
+                        </p>
+
+
+                        <!-- Brisbane -->
+                        <h3 style="margin-top:22px">
+                            Brisbane
+                        </h3>
+
+                        <p>
+                            50 River Place,
+                            Brisbane QLD 4000,
+                            Australia
+                        </p>
+
+
+                        <!-- General Contact -->
+                        <p style="margin-top:22px">
+
+                            <strong>Phone:</strong>
+                            +61 2 8000 1234
+
+                            <br>
+
+                            <strong>Email:</strong>
+                            hello@nova-corporation.example
+
+                            <br>
+
+                            <strong>Hours:</strong>
+                            Monday–Friday,
+                            9:00–17:00 AEST
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- =====================================
+                     CONTACT FORM
+                ====================================== -->
+
+                <div class="card reveal">
+
+                    <div class="card-body">
+
+                        <form
+                            data-demo
+                            data-message="Thanks — your message has been received."
+                        >
+
+                            <div class="form-grid">
+
+
+                                <!-- Name -->
+                                <div class="field">
+
+                                    <label for="name">
+                                        Name
+                                    </label>
+
+                                    <input
+                                        id="name"
+                                        required
+                                        placeholder="Your name"
+                                    >
+
+                                </div>
+
+
+                                <!-- Email -->
+                                <div class="field">
+
+                                    <label for="email">
+                                        Email
+                                    </label>
+
+                                    <input
+                                        id="email"
+                                        type="email"
+                                        required
+                                        placeholder="you@example.com"
+                                    >
+
+                                </div>
+
+
+                                <!-- Company -->
+                                <div class="field">
+
+                                    <label for="company">
+                                        Company
+                                    </label>
+
+                                    <input
+                                        id="company"
+                                        placeholder="Company name"
+                                    >
+
+                                </div>
+
+
+                                <!-- Topic -->
+                                <div class="field">
+
+                                    <label for="topic">
+                                        Topic
+                                    </label>
+
+                                    <select id="topic">
+
+                                        <option>
+                                            General enquiry
+                                        </option>
+
+                                        <option>
+                                            Services
+                                        </option>
+
+                                        <option>
+                                            Products
+                                        </option>
+
+                                        <option>
+                                            Careers
+                                        </option>
+
+                                    </select>
+
+                                </div>
+
+
+                                <!-- Message -->
+                                <div class="field full">
+
+                                    <label for="message">
+                                        Message
+                                    </label>
+
+                                    <textarea
+                                        id="message"
+                                        required
+                                        placeholder="Tell us about your project"
+                                    ></textarea>
+
+                                </div>
+
+
+                                <!-- Submit -->
+                                <div class="field full">
+
+                                    <button
+                                        class="btn btn-primary"
+                                        type="submit"
+                                    >
+
+                                        Send enquiry
+
+                                        <i class="fa-solid fa-arrow-right"></i>
+
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             FAQ
+        ========================================== -->
+
+        <section
+            class="section"
+            id="faq"
+        >
+
+            <div class="container section-head reveal">
+
+                <span class="eyebrow">
+                    FAQ
+                </span>
+
+                <h2>
+                    Before you reach out.
+                </h2>
+
+            </div>
+
+
+            <div class="container">
+
+
+                <!-- FAQ 1 -->
+                <div class="faq-item reveal">
+
+                    <button
+                        class="faq-q"
+                        aria-expanded="false"
+                    >
+
+                        Is NOVA Corporation fictional?
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </button>
+
+
+                    <div class="faq-a">
+
+                        <p>
+                            Yes. This is a ready-to-customise
+                            website template with fictional
+                            company details.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 2 -->
+                <div class="faq-item reveal">
+
+                    <button
+                        class="faq-q"
+                        aria-expanded="false"
+                    >
+
+                        Can I replace the office details?
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </button>
+
+
+                    <div class="faq-a">
+
+                        <p>
+                            Yes. Search the contact page for the
+                            office, phone and email text and
+                            replace it with your information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- FAQ 3 -->
+                <div class="faq-item reveal">
+
+                    <button
+                        class="faq-q"
+                        aria-expanded="false"
+                    >
+
+                        Where should I update social links?
+
+                        <i class="fa-solid fa-plus"></i>
+
+                    </button>
+
+
+                    <div class="faq-a">
+
+                        <p>
+                            Update the social URLs in the footer
+                            and contact/news sections.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             WHATSAPP CTA
+        ========================================== -->
+
+        <section class="section">
+
+            <div class="container cta reveal">
+
+                <h2>
+                    Prefer a quick message?
+                </h2>
+
+                <p>
+                    Use the floating WhatsApp button to replace
+                    the placeholder number with your preferred
+                    business contact.
+                </p>
+
+
+                <a
+                    class="btn btn-primary"
+                    href="https://wa.me/61412345678"
+                >
+
+                    Open WhatsApp
+
+                    <i class="fa-brands fa-whatsapp"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+
+            <!-- Company Information -->
+            <div>
+
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                    style="height:42px;width:auto"
+                >
+
+                <p style="margin-top:18px">
+                    NOVA Corporation is an Australian technology
+                    and engineering partner helping organisations
+                    build resilient, intelligent operations.
+                </p>
+
+
+                <!-- Social Media -->
+                <div
+                    class="socials"
+                    style="margin-top:20px"
+                >
+
+                    <a
+                        class="social"
+                        href="https://wa.me/61412345678"
+                        aria-label="WhatsApp"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.instagram.com/nova.corporation.example/"
+                        aria-label="Instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.facebook.com/"
+                        aria-label="Facebook"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.linkedin.com/"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.youtube.com/"
+                        aria-label="YouTube"
+                    >
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Company Links -->
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <p>
+                    <a href="about.html">
+                        About
+                    </a>
+                </p>
+
+                <p>
+                    <a href="projects.html">
+                        Projects
+                    </a>
+                </p>
+
+                <p>
+                    <a href="careers.html">
+                        Careers
+                    </a>
+                </p>
+
+                <p>
+                    <a href="news.html">
+                        News
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- Solutions Links -->
+            <div>
+
+                <h3>
+                    Solutions
+                </h3>
+
+                <p>
+                    <a href="services.html">
+                        Services
+                    </a>
+                </p>
+
+                <p>
+                    <a href="products.html">
+                        Products
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html#faq">
+                        FAQ
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- Newsletter -->
+            <div>
+
+                <h3>
+                    Newsletter
+                </h3>
+
+                <p>
+                    Receive occasional insights from
+                    NOVA Corporation.
+                </p>
+
+
+                <form
+                    class="newsletter"
+                    data-demo
+                    data-message="Thanks — you are subscribed."
+                >
+
+                    <input
+                        type="email"
+                        required
+                        placeholder="Email address"
+                        aria-label="Email address"
+                    >
+
+                    <button aria-label="Subscribe">
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================================
+             FOOTER BOTTOM
+        ========================================== -->
+
+        <div class="container footer-bottom">
+
+            <span>
+                © 2020 NOVA Corporation.
+                All rights reserved.
+            </span>
+
+
+            <span>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                ·
+
+                <a href="#">
+                    Terms & Conditions
+                </a>
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         FLOATING WHATSAPP
+    ========================================== -->
+
+    <a
+        class="whatsapp"
+        href="https://wa.me/61412345678"
+        aria-label="Chat with NOVA Corporation on WhatsApp"
+    >
+
+        <i class="fa-brands fa-whatsapp fa-xl"></i>
+
+    </a>
+
+
+    <!-- Toast -->
+    <div
+        class="toast"
+        role="status"
+    ></div>
+
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

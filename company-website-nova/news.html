@@ -1,0 +1,679 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <!-- =========================
+         PAGE TITLE & META
+    ========================== -->
+    <title>News | NOVA Corporation</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="NOVA Corporation — Australian technology, engineering and intelligent operations."
+    >
+
+    <!-- =========================
+         GOOGLE FONTS
+    ========================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- =========================
+         FONT AWESOME
+    ========================== -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- =========================
+         MAIN CSS
+    ========================== -->
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- =========================
+         THEME INITIALIZATION
+         Keeps Light/Dark mode stable
+         while moving between pages.
+    ========================== -->
+    <script>
+        (function () {
+            try {
+                const theme = sessionStorage.getItem("nova-theme");
+
+                document.documentElement.dataset.theme =
+                    theme === "dark" ? "dark" : "light";
+
+            } catch (error) {
+                document.documentElement.dataset.theme = "light";
+            }
+        })();
+    </script>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER / NAVIGATION
+    ====================================================== -->
+    <header class="site-header">
+
+        <div class="container navbar">
+
+
+            <!-- =========================
+                 COMPANY LOGO
+            ========================== -->
+            <a href="index.html" class="logo">
+
+                <!-- Replace this with your company logo -->
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                >
+
+            </a>
+
+
+            <!-- =========================
+                 MAIN NAVIGATION
+            ========================== -->
+            <nav>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="services.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="products.html">
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="projects.html">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="careers.html">
+                            Careers
+                        </a>
+                    </li>
+
+                    <!-- Active Page -->
+                    <li>
+                        <a class="nav-link active" href="news.html">
+                            News
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- =========================
+                 NAVIGATION ACTIONS
+            ========================== -->
+            <div class="nav-actions">
+
+                <!-- Light / Dark Mode -->
+                <button
+                    class="icon-btn"
+                    data-theme-toggle
+                    aria-label="Switch theme"
+                ></button>
+
+                <!-- Mobile Menu -->
+                <button
+                    class="icon-btn menu-toggle"
+                    data-menu-toggle
+                    aria-label="Open mobile menu"
+                >
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+    ====================================================== -->
+    <main>
+
+
+        <!-- =================================================
+             PAGE HERO
+        ================================================== -->
+        <section class="page-hero">
+
+            <div class="container reveal">
+
+                <span class="eyebrow">
+                    News & insights
+                </span>
+
+                <h1>
+                    Ideas from NOVA.
+                </h1>
+
+                <p>
+                    Company updates, practical insights and stories
+                    from the world of technology and operations.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             NEWS ARTICLES
+        ================================================== -->
+        <section class="section">
+
+            <div class="container grid grid-2">
+
+
+                <!-- =========================
+                     NEWS ARTICLE 01
+                ========================== -->
+                <article class="card reveal">
+
+                    <!-- Article Image -->
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/news/news-01.svg"
+                            alt="NOVA capability update"
+                        >
+
+                    </div>
+
+
+                    <!-- Article Content -->
+                    <div class="card-body">
+
+                        <span class="eyebrow">
+                            Company
+                        </span>
+
+                        <h3>
+                            NOVA expands capability across Australia
+                        </h3>
+
+
+                        <!-- Article Meta -->
+                        <div class="meta">
+
+                            <span>
+                                2020 reference
+                            </span>
+
+                            <span>
+                                NOVA Corporation
+                            </span>
+
+                        </div>
+
+
+                        <p>
+                            How multidisciplinary delivery helps clients
+                            connect strategy with execution.
+                        </p>
+
+
+                        <!-- Read More -->
+                        <a class="arrow" href="#">
+
+                            Read more
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =========================
+                     NEWS ARTICLE 02
+                ========================== -->
+                <article class="card reveal delay-1">
+
+                    <!-- Article Image -->
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/news/news-02.svg"
+                            alt="Smart infrastructure insight"
+                        >
+
+                    </div>
+
+
+                    <!-- Article Content -->
+                    <div class="card-body">
+
+                        <span class="eyebrow">
+                            Insight
+                        </span>
+
+                        <h3>
+                            Why connected infrastructure matters
+                        </h3>
+
+
+                        <!-- Article Meta -->
+                        <div class="meta">
+
+                            <span>
+                                Insight
+                            </span>
+
+                            <span>
+                                NOVA Corporation
+                            </span>
+
+                        </div>
+
+
+                        <p>
+                            A practical view of how data and automation
+                            can improve operational confidence.
+                        </p>
+
+
+                        <!-- Read More -->
+                        <a class="arrow" href="#">
+
+                            Read more
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             EVENTS / SOCIAL SECTION
+        ================================================== -->
+        <section class="section">
+
+            <div class="container section-head reveal">
+
+                <span class="eyebrow">
+                    Events
+                </span>
+
+                <h2>
+                    Meet NOVA in Australia.
+                </h2>
+
+                <p>
+                    Follow our social channels for future announcements,
+                    events and industry conversations.
+                </p>
+
+
+                <!-- =========================
+                     SOCIAL MEDIA LINKS
+                ========================== -->
+                <div
+                    class="socials"
+                    style="margin-top:22px"
+                >
+
+                    <!-- Instagram -->
+                    <a
+                        class="social"
+                        href="https://www.instagram.com/nova.corporation.example/"
+                        aria-label="Instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+
+                    <!-- LinkedIn -->
+                    <a
+                        class="social"
+                        href="https://www.linkedin.com/"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+
+                    <!-- YouTube -->
+                    <a
+                        class="social"
+                        href="https://www.youtube.com/"
+                        aria-label="YouTube"
+                    >
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+
+            <!-- =========================
+                 FOOTER COMPANY INFO
+            ========================== -->
+            <div>
+
+                <!-- Footer Logo -->
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                    style="height:42px;width:auto"
+                >
+
+
+                <!-- Company Description -->
+                <p style="margin-top:18px">
+                    NOVA Corporation is an Australian technology
+                    and engineering partner helping organisations
+                    build resilient, intelligent operations.
+                </p>
+
+
+                <!-- =========================
+                     FOOTER SOCIAL LINKS
+                ========================== -->
+                <div
+                    class="socials"
+                    style="margin-top:20px"
+                >
+
+                    <!-- WhatsApp -->
+                    <a
+                        class="social"
+                        href="https://wa.me/61412345678"
+                        aria-label="WhatsApp"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+
+                    <!-- Instagram -->
+                    <a
+                        class="social"
+                        href="https://www.instagram.com/nova.corporation.example/"
+                        aria-label="Instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+
+                    <!-- Facebook -->
+                    <a
+                        class="social"
+                        href="https://www.facebook.com/"
+                        aria-label="Facebook"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+
+                    <!-- LinkedIn -->
+                    <a
+                        class="social"
+                        href="https://www.linkedin.com/"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+
+                    <!-- YouTube -->
+                    <a
+                        class="social"
+                        href="https://www.youtube.com/"
+                        aria-label="YouTube"
+                    >
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- =========================
+                 FOOTER COMPANY LINKS
+            ========================== -->
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <p>
+                    <a href="about.html">
+                        About
+                    </a>
+                </p>
+
+                <p>
+                    <a href="projects.html">
+                        Projects
+                    </a>
+                </p>
+
+                <p>
+                    <a href="careers.html">
+                        Careers
+                    </a>
+                </p>
+
+                <p>
+                    <a href="news.html">
+                        News
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 FOOTER SOLUTIONS LINKS
+            ========================== -->
+            <div>
+
+                <h3>
+                    Solutions
+                </h3>
+
+                <p>
+                    <a href="services.html">
+                        Services
+                    </a>
+                </p>
+
+                <p>
+                    <a href="products.html">
+                        Products
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html#faq">
+                        FAQ
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- =========================
+                 NEWSLETTER
+            ========================== -->
+            <div>
+
+                <h3>
+                    Newsletter
+                </h3>
+
+                <p>
+                    Receive occasional insights from NOVA Corporation.
+                </p>
+
+
+                <!-- Newsletter Form -->
+                <form
+                    class="newsletter"
+                    data-demo
+                    data-message="Thanks — you are subscribed."
+                >
+
+                    <input
+                        type="email"
+                        required
+                        placeholder="Email address"
+                        aria-label="Email address"
+                    >
+
+                    <button
+                        aria-label="Subscribe"
+                    >
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             FOOTER BOTTOM
+        ================================================== -->
+        <div class="container footer-bottom">
+
+            <!-- Copyright -->
+            <span>
+                © 2020 NOVA Corporation. All rights reserved.
+            </span>
+
+
+            <!-- Legal Links -->
+            <span>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                ·
+
+                <a href="#">
+                    Terms & Conditions
+                </a>
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         FLOATING WHATSAPP BUTTON
+    ====================================================== -->
+    <a
+        class="whatsapp"
+        href="https://wa.me/61412345678"
+        aria-label="Chat with NOVA Corporation on WhatsApp"
+    >
+        <i class="fa-brands fa-whatsapp fa-xl"></i>
+    </a>
+
+
+    <!-- =====================================================
+         TOAST NOTIFICATION
+    ====================================================== -->
+    <div
+        class="toast"
+        role="status"
+    ></div>
+
+
+    <!-- =====================================================
+         MAIN JAVASCRIPT
+    ====================================================== -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

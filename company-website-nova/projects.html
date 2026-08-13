@@ -1,0 +1,757 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <title>Projects | NOVA Corporation</title>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="NOVA Corporation — Australian technology, engineering and intelligent operations."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- =========================================
+         THEME PERSISTENCE
+    ========================================== -->
+    <script>
+
+        /* Keep Light/Dark mode stable while moving between pages. */
+        (function () {
+
+            try {
+
+                const theme = sessionStorage.getItem("nova-theme");
+
+                document.documentElement.dataset.theme =
+                    theme === "dark" ? "dark" : "light";
+
+            } catch (error) {
+
+                document.documentElement.dataset.theme = "light";
+
+            }
+
+        })();
+
+    </script>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER / NAVIGATION
+    ========================================== -->
+
+    <header class="site-header">
+
+        <div class="container navbar">
+
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+
+                <!-- Replace this with your company logo -->
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                >
+
+            </a>
+
+
+            <!-- Navigation -->
+            <nav>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="services.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="products.html">
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link active" href="projects.html">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="careers.html">
+                            Careers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="news.html">
+                            News
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- Navigation Actions -->
+            <div class="nav-actions">
+
+                <!-- Theme Toggle -->
+                <button
+                    class="icon-btn"
+                    data-theme-toggle
+                    aria-label="Switch theme"
+                ></button>
+
+
+                <!-- Mobile Menu -->
+                <button
+                    class="icon-btn menu-toggle"
+                    data-menu-toggle
+                    aria-label="Open mobile menu"
+                >
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main>
+
+
+        <!-- =========================================
+             PAGE HERO
+        ========================================== -->
+
+        <section class="page-hero">
+
+            <div class="container reveal">
+
+                <span class="eyebrow">
+                    Projects
+                </span>
+
+                <h1>
+                    Selected work, built around real outcomes.
+                </h1>
+
+                <p>
+                    A snapshot of NOVA programmes across Australian
+                    infrastructure, digital operations and automation.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PROJECTS SECTION
+        ========================================== -->
+
+        <section class="section">
+
+
+            <!-- Project Filters -->
+            <div
+                class="container filters"
+                data-filter-group="projects"
+            >
+
+                <button
+                    class="filter active"
+                    data-filter="all"
+                >
+                    All
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="infrastructure"
+                >
+                    Infrastructure
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="digital"
+                >
+                    Digital
+                </button>
+
+                <button
+                    class="filter"
+                    data-filter="automation"
+                >
+                    Automation
+                </button>
+
+            </div>
+
+
+            <!-- Project Cards -->
+            <div class="container grid grid-3">
+
+
+                <!-- =====================================
+                     PROJECT 1 — HARBOUR SYSTEMS
+                ====================================== -->
+
+                <article
+                    class="card reveal"
+                    data-filter-group="projects"
+                    data-category="infrastructure"
+                    data-modal-card
+                    data-title="Harbour Systems"
+                    data-image="images/projects/project-01.svg"
+                    data-description="A connected infrastructure programme designed to improve visibility and operational confidence in Sydney."
+                >
+
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/projects/project-01.svg"
+                            alt="Harbour Systems"
+                        >
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <span class="eyebrow">
+                            Infrastructure
+                        </span>
+
+                        <h3>
+                            Harbour Systems
+                        </h3>
+
+
+                        <div class="meta">
+
+                            <span>
+                                Sydney
+                            </span>
+
+                            <span>
+                                Infrastructure
+                            </span>
+
+                        </div>
+
+
+                        <a
+                            class="arrow"
+                            href="javascript:void(0)"
+                        >
+
+                            View project
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================================
+                     PROJECT 2 — METRO INTELLIGENCE
+                ====================================== -->
+
+                <article
+                    class="card reveal delay-1"
+                    data-filter-group="projects"
+                    data-category="digital"
+                    data-modal-card
+                    data-title="Metro Intelligence"
+                    data-image="images/projects/project-02.svg"
+                    data-description="A Melbourne digital operations programme connecting data, reporting and workflows."
+                >
+
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/projects/project-02.svg"
+                            alt="Metro Intelligence"
+                        >
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <span class="eyebrow">
+                            Digital
+                        </span>
+
+                        <h3>
+                            Metro Intelligence
+                        </h3>
+
+
+                        <div class="meta">
+
+                            <span>
+                                Melbourne
+                            </span>
+
+                            <span>
+                                Data
+                            </span>
+
+                        </div>
+
+
+                        <a
+                            class="arrow"
+                            href="javascript:void(0)"
+                        >
+
+                            View project
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================================
+                     PROJECT 3 — COASTAL NETWORK
+                ====================================== -->
+
+                <article
+                    class="card reveal delay-2"
+                    data-filter-group="projects"
+                    data-category="automation"
+                    data-modal-card
+                    data-title="Coastal Network"
+                    data-image="images/projects/project-03.svg"
+                    data-description="A Brisbane automation and monitoring initiative built for scalable operations."
+                >
+
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/projects/project-03.svg"
+                            alt="Coastal Network"
+                        >
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <span class="eyebrow">
+                            Automation
+                        </span>
+
+                        <h3>
+                            Coastal Network
+                        </h3>
+
+
+                        <div class="meta">
+
+                            <span>
+                                Brisbane
+                            </span>
+
+                            <span>
+                                Automation
+                            </span>
+
+                        </div>
+
+
+                        <a
+                            class="arrow"
+                            href="javascript:void(0)"
+                        >
+
+                            View project
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PROJECT MODAL
+        ========================================== -->
+
+        <div
+            class="modal"
+            data-modal
+            role="dialog"
+            aria-modal="true"
+        >
+
+            <div class="modal-box">
+
+
+                <!-- Close Button -->
+                <button
+                    class="icon-btn modal-close"
+                    data-modal-close
+                    aria-label="Close"
+                >
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+
+                <!-- Modal Image -->
+                <img
+                    data-modal-image
+                    src="images/projects/project-01.svg"
+                    alt=""
+                >
+
+
+                <!-- Modal Content -->
+                <div class="modal-content">
+
+                    <h2 data-modal-title>
+                        NOVA
+                    </h2>
+
+                    <p data-modal-text></p>
+
+
+                    <a
+                        class="btn btn-primary"
+                        href="contact.html"
+                        style="margin-top:20px"
+                    >
+                        Discuss a similar project
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+
+            <!-- Company Information -->
+            <div>
+
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                    style="height:42px;width:auto"
+                >
+
+                <p style="margin-top:18px">
+                    NOVA Corporation is an Australian technology and
+                    engineering partner helping organisations build
+                    resilient, intelligent operations.
+                </p>
+
+
+                <!-- Social Media -->
+                <div
+                    class="socials"
+                    style="margin-top:20px"
+                >
+
+                    <a
+                        class="social"
+                        href="https://wa.me/61412345678"
+                        aria-label="WhatsApp"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.instagram.com/nova.corporation.example/"
+                        aria-label="Instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.facebook.com/"
+                        aria-label="Facebook"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.linkedin.com/"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.youtube.com/"
+                        aria-label="YouTube"
+                    >
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Company Links -->
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <p>
+                    <a href="about.html">
+                        About
+                    </a>
+                </p>
+
+                <p>
+                    <a href="projects.html">
+                        Projects
+                    </a>
+                </p>
+
+                <p>
+                    <a href="careers.html">
+                        Careers
+                    </a>
+                </p>
+
+                <p>
+                    <a href="news.html">
+                        News
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- Solutions Links -->
+            <div>
+
+                <h3>
+                    Solutions
+                </h3>
+
+                <p>
+                    <a href="services.html">
+                        Services
+                    </a>
+                </p>
+
+                <p>
+                    <a href="products.html">
+                        Products
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html#faq">
+                        FAQ
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- Newsletter -->
+            <div>
+
+                <h3>
+                    Newsletter
+                </h3>
+
+                <p>
+                    Receive occasional insights from NOVA Corporation.
+                </p>
+
+
+                <form
+                    class="newsletter"
+                    data-demo
+                    data-message="Thanks — you are subscribed."
+                >
+
+                    <input
+                        type="email"
+                        required
+                        placeholder="Email address"
+                        aria-label="Email address"
+                    >
+
+                    <button aria-label="Subscribe">
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================================
+             FOOTER BOTTOM
+        ========================================== -->
+
+        <div class="container footer-bottom">
+
+            <span>
+                © 2020 NOVA Corporation. All rights reserved.
+            </span>
+
+            <span>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                ·
+
+                <a href="#">
+                    Terms & Conditions
+                </a>
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         FLOATING WHATSAPP
+    ========================================== -->
+
+    <a
+        class="whatsapp"
+        href="https://wa.me/61412345678"
+        aria-label="Chat with NOVA Corporation on WhatsApp"
+    >
+
+        <i class="fa-brands fa-whatsapp fa-xl"></i>
+
+    </a>
+
+
+    <!-- Toast -->
+    <div
+        class="toast"
+        role="status"
+    ></div>
+
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

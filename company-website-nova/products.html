@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+
+    <title>Products | NOVA Corporation</title>
+
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="NOVA Corporation — Australian technology, engineering and intelligent operations."
+    >
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+
+    <!-- =========================================
+         THEME PERSISTENCE
+    ========================================== -->
+    <script>
+
+        /* Keep Light/Dark mode stable while moving between pages. */
+        (function () {
+
+            try {
+
+                const theme = sessionStorage.getItem("nova-theme");
+
+                document.documentElement.dataset.theme =
+                    theme === "dark" ? "dark" : "light";
+
+            } catch (error) {
+
+                document.documentElement.dataset.theme = "light";
+
+            }
+
+        })();
+
+    </script>
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER / NAVIGATION
+    ========================================== -->
+    <header class="site-header">
+
+        <div class="container navbar">
+
+
+            <!-- Logo -->
+            <a href="index.html" class="logo">
+
+                <!-- Replace this with your company logo -->
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                >
+
+            </a>
+
+
+            <!-- Navigation -->
+            <nav>
+
+                <ul class="nav-links">
+
+                    <li>
+                        <a class="nav-link" href="index.html">
+                            Home
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="about.html">
+                            About
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="services.html">
+                            Services
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link active" href="products.html">
+                            Products
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="projects.html">
+                            Projects
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="careers.html">
+                            Careers
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="news.html">
+                            News
+                        </a>
+                    </li>
+
+                    <li>
+                        <a class="nav-link" href="contact.html">
+                            Contact
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+
+            <!-- Navigation Actions -->
+            <div class="nav-actions">
+
+                <!-- Dark / Light Mode -->
+                <button
+                    class="icon-btn"
+                    data-theme-toggle
+                    aria-label="Switch theme">
+                </button>
+
+
+                <!-- Mobile Menu -->
+                <button
+                    class="icon-btn menu-toggle"
+                    data-menu-toggle
+                    aria-label="Open mobile menu"
+                >
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+    <main>
+
+
+        <!-- =========================================
+             PAGE HERO
+        ========================================== -->
+        <section class="page-hero">
+
+            <div class="container reveal">
+
+                <span class="eyebrow">
+                    Products
+                </span>
+
+                <h1>
+                    Solutions that turn complexity into clarity.
+                </h1>
+
+                <p>
+                    Explore NOVA platforms designed for connected,
+                    measurable and resilient operations.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PRODUCT FILTERS
+        ========================================== -->
+        <section
+            class="section"
+            style="padding-bottom:25px"
+        >
+
+            <div class="container">
+
+
+                <!-- Section Heading -->
+                <div class="section-head reveal">
+
+                    <span class="eyebrow">
+                        Product catalogue
+                    </span>
+
+                    <h2>
+                        Find the right solution.
+                    </h2>
+
+                </div>
+
+
+                <!-- Filters -->
+                <div
+                    class="filters"
+                    data-filter-group="products"
+                    aria-label="Product filters"
+                >
+
+                    <button
+                        class="filter active"
+                        type="button"
+                        data-filter="all"
+                    >
+                        All Products
+                    </button>
+
+                    <button
+                        class="filter"
+                        type="button"
+                        data-filter="platform"
+                    >
+                        Platforms
+                    </button>
+
+                    <button
+                        class="filter"
+                        type="button"
+                        data-filter="monitoring"
+                    >
+                        Monitoring
+                    </button>
+
+                    <button
+                        class="filter"
+                        type="button"
+                        data-filter="operations"
+                    >
+                        Operations
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PRODUCT CARDS
+        ========================================== -->
+        <section class="section">
+
+            <div class="container grid grid-3">
+
+
+                <!-- =====================================
+                     PRODUCT 1 — NOVA GRID
+                ====================================== -->
+                <article
+                    class="card reveal"
+                    data-filter-group="products"
+                    data-category="platform"
+                    data-modal-card
+                    data-title="NOVA Grid"
+                    data-image="images/products/product-01.svg"
+                    data-description="NOVA Grid connects operational signals, dashboards and workflows into an intelligent control layer."
+                >
+
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/products/product-01.svg"
+                            alt="NOVA Grid"
+                        >
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <span class="eyebrow">
+                            Platform
+                        </span>
+
+                        <h3>
+                            NOVA Grid
+                        </h3>
+
+                        <p>
+                            Intelligent energy and infrastructure operations.
+                        </p>
+
+
+                        <div class="meta">
+
+                            <span>
+                                Cloud ready
+                            </span>
+
+                            <span>
+                                API enabled
+                            </span>
+
+                        </div>
+
+
+                        <a
+                            class="arrow"
+                            href="javascript:void(0)"
+                        >
+                            View details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================================
+                     PRODUCT 2 — NOVA SENSE
+                ====================================== -->
+                <article
+                    class="card reveal delay-1"
+                    data-filter-group="products"
+                    data-category="monitoring"
+                    data-modal-card
+                    data-title="NOVA Sense"
+                    data-image="images/products/product-02.svg"
+                    data-description="NOVA Sense provides a connected monitoring layer for assets, environments and operational performance."
+                >
+
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/products/product-02.svg"
+                            alt="NOVA Sense"
+                        >
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <span class="eyebrow">
+                            Monitoring
+                        </span>
+
+                        <h3>
+                            NOVA Sense
+                        </h3>
+
+                        <p>
+                            Connected monitoring for critical operations.
+                        </p>
+
+
+                        <div class="meta">
+
+                            <span>
+                                Real time
+                            </span>
+
+                            <span>
+                                Alerts
+                            </span>
+
+                        </div>
+
+
+                        <a
+                            class="arrow"
+                            href="javascript:void(0)"
+                        >
+                            View details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =====================================
+                     PRODUCT 3 — NOVA FLOW
+                ====================================== -->
+                <article
+                    class="card reveal delay-2"
+                    data-filter-group="products"
+                    data-category="operations"
+                    data-modal-card
+                    data-title="NOVA Flow"
+                    data-image="images/products/product-03.svg"
+                    data-description="NOVA Flow orchestrates operational workflows so teams can see, prioritise and act with confidence."
+                >
+
+                    <div class="media">
+
+                        <img
+                            loading="lazy"
+                            src="images/products/product-03.svg"
+                            alt="NOVA Flow"
+                        >
+
+                    </div>
+
+
+                    <div class="card-body">
+
+                        <span class="eyebrow">
+                            Operations
+                        </span>
+
+                        <h3>
+                            NOVA Flow
+                        </h3>
+
+                        <p>
+                            Workflow orchestration for high-performance teams.
+                        </p>
+
+
+                        <div class="meta">
+
+                            <span>
+                                Automation
+                            </span>
+
+                            <span>
+                                Analytics
+                            </span>
+
+                        </div>
+
+
+                        <a
+                            class="arrow"
+                            href="javascript:void(0)"
+                        >
+                            View details
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PRODUCT COMPARISON
+        ========================================== -->
+        <section class="section">
+
+            <div class="container section-head reveal">
+
+                <span class="eyebrow">
+                    Compare
+                </span>
+
+                <h2>
+                    Choose the capability that fits your operation.
+                </h2>
+
+            </div>
+
+
+            <div class="container card reveal">
+
+                <div class="card-body">
+
+                    <div class="grid grid-3">
+
+
+                        <!-- NOVA Grid -->
+                        <div>
+
+                            <h3>
+                                NOVA Grid
+                            </h3>
+
+                            <p>
+                                Infrastructure intelligence
+                            </p>
+
+                        </div>
+
+
+                        <!-- NOVA Sense -->
+                        <div>
+
+                            <h3>
+                                NOVA Sense
+                            </h3>
+
+                            <p>
+                                Monitoring & alerts
+                            </p>
+
+                        </div>
+
+
+                        <!-- NOVA Flow -->
+                        <div>
+
+                            <h3>
+                                NOVA Flow
+                            </h3>
+
+                            <p>
+                                Workflow orchestration
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             PRODUCT DETAILS MODAL
+        ========================================== -->
+        <div
+            class="modal"
+            data-modal
+            role="dialog"
+            aria-modal="true"
+        >
+
+            <div class="modal-box">
+
+
+                <!-- Close Button -->
+                <button
+                    class="icon-btn modal-close"
+                    data-modal-close
+                    aria-label="Close"
+                >
+
+                    <i class="fa-solid fa-xmark"></i>
+
+                </button>
+
+
+                <!-- Modal Image -->
+                <img
+                    data-modal-image
+                    src="images/products/product-01.svg"
+                    alt=""
+                >
+
+
+                <!-- Modal Content -->
+                <div class="modal-content">
+
+                    <h2 data-modal-title>
+                        NOVA
+                    </h2>
+
+                    <p data-modal-text></p>
+
+
+                    <a
+                        class="btn btn-primary"
+                        href="contact.html"
+                        style="margin-top:20px"
+                    >
+                        Request a conversation
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- =========================================
+         FOOTER
+    ========================================== -->
+    <footer class="site-footer">
+
+        <div class="container footer-grid">
+
+
+            <!-- Company Information -->
+            <div>
+
+                <img
+                    src="images/logo/logo.png"
+                    alt="NOVA Corporation logo"
+                    style="height:42px;width:auto"
+                >
+
+                <p style="margin-top:18px">
+                    NOVA Corporation is an Australian technology and
+                    engineering partner helping organisations build
+                    resilient, intelligent operations.
+                </p>
+
+
+                <!-- Social Media -->
+                <div
+                    class="socials"
+                    style="margin-top:20px"
+                >
+
+                    <a
+                        class="social"
+                        href="https://wa.me/61412345678"
+                        aria-label="WhatsApp"
+                    >
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.instagram.com/nova.corporation.example/"
+                        aria-label="Instagram"
+                    >
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.facebook.com/"
+                        aria-label="Facebook"
+                    >
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.linkedin.com/"
+                        aria-label="LinkedIn"
+                    >
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a
+                        class="social"
+                        href="https://www.youtube.com/"
+                        aria-label="YouTube"
+                    >
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Company Links -->
+            <div>
+
+                <h3>
+                    Company
+                </h3>
+
+                <p>
+                    <a href="about.html">
+                        About
+                    </a>
+                </p>
+
+                <p>
+                    <a href="projects.html">
+                        Projects
+                    </a>
+                </p>
+
+                <p>
+                    <a href="careers.html">
+                        Careers
+                    </a>
+                </p>
+
+                <p>
+                    <a href="news.html">
+                        News
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- Solutions Links -->
+            <div>
+
+                <h3>
+                    Solutions
+                </h3>
+
+                <p>
+                    <a href="services.html">
+                        Services
+                    </a>
+                </p>
+
+                <p>
+                    <a href="products.html">
+                        Products
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </p>
+
+                <p>
+                    <a href="contact.html#faq">
+                        FAQ
+                    </a>
+                </p>
+
+            </div>
+
+
+            <!-- Newsletter -->
+            <div>
+
+                <h3>
+                    Newsletter
+                </h3>
+
+                <p>
+                    Receive occasional insights from NOVA Corporation.
+                </p>
+
+
+                <form
+                    class="newsletter"
+                    data-demo
+                    data-message="Thanks — you are subscribed."
+                >
+
+                    <input
+                        type="email"
+                        required
+                        placeholder="Email address"
+                        aria-label="Email address"
+                    >
+
+                    <button
+                        aria-label="Subscribe"
+                    >
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================================
+             FOOTER BOTTOM
+        ========================================== -->
+        <div class="container footer-bottom">
+
+            <span>
+                © 2020 NOVA Corporation. All rights reserved.
+            </span>
+
+
+            <span>
+
+                <a href="#">
+                    Privacy Policy
+                </a>
+
+                ·
+
+                <a href="#">
+                    Terms & Conditions
+                </a>
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =========================================
+         FLOATING WHATSAPP BUTTON
+    ========================================== -->
+    <a
+        class="whatsapp"
+        href="https://wa.me/61412345678"
+        aria-label="Chat with NOVA Corporation on WhatsApp"
+    >
+
+        <i class="fa-brands fa-whatsapp fa-xl"></i>
+
+    </a>
+
+
+    <!-- Toast Notification -->
+    <div
+        class="toast"
+        role="status"
+    ></div>
+
+
+    <!-- Main JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
